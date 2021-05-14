@@ -1,6 +1,6 @@
-Welcome to the Portal.Web.API wiki!
+# Welcome to the Portal.Web.API wiki!
 
-In this project, I will demo the steps required to configure a ASP.NET core Web API project with JWT (JSON Web Tokens) authentication. **Authentication** is the process of validating user credentials while **authorization** is the process of checking privileges for a user to access specific modules in an application. 
+In this project, I will demo the steps required to configure a **ASP.NET core Web API project with JWT (JSON Web Tokens) authentication**. **Authentication** is the process of validating user credentials while **authorization** is the process of checking privileges for a user to access specific modules in an application. 
 
 We will see how to protect an ASP.NET Core Web API application by implementing JWT authentication. We will also see how to use authorization in ASP.NET Core to provide access to various functionality of the application. User credentials will be stored in an SQL server database and we will use Entity framework and Identity framework for database operations.
 
