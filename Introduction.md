@@ -1,10 +1,12 @@
 # Welcome to the ASP.NET core Web API project with JWT (JSON Web Tokens) authentication wiki!
 
-In this project, I will demo the steps required to configure a **ASP.NET core Web API project with JWT (JSON Web Tokens) authentication**. **Authentication** is the process of validating user credentials while **authorization** is the process of checking privileges for a user to access specific modules in an application. 
+In this project, I will demo the steps required to configure a **ASP.NET core Web API project with JWT (JSON Web Tokens) authentication**. 
 
-We will see how to protect an ASP.NET Core Web API application by implementing JWT authentication. We will also see how to use authorization in ASP.NET Core to provide access to various functionality of the application. User credentials will be stored in an SQL server database and we will use Entity framework and Identity framework for database operations.
+**Authentication** is the process of validating user credentials while **Authorization** is the process of checking privileges for a user to access specific modules of an application. 
 
-JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.
+We will see how to protect an ASP.NET Core Web API application by implementing JWT authentication. User credentials will be stored in a SQL server database. Entity framework core will be used to communicate with the database.
+
+**JSON Web Token** (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.
  
 In its compact form, JSON Web Tokens consist of three parts separated by dots (.), which are:
 Header(h)
